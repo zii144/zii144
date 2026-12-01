@@ -3,7 +3,8 @@
   "private": true,
   "description": "Generators for the profile README cards",
   "scripts": {
-    "cards": "node scripts/generate-stats.mjs && node scripts/generate-ai-usage.mjs"
+    "cards": "node scripts/generate-stats.mjs && node scripts/generate-ai-usage.mjs",
+    "report": "AI_USAGE_JSON=\"${TMPDIR:-/tmp}/zii144-usage.json\" node scripts/generate-ai-usage.mjs && AI_USAGE_JSON=\"${TMPDIR:-/tmp}/zii144-usage.json\" node scripts/report.mjs"
   },
   "engines": { "node": ">=22" }
 }
